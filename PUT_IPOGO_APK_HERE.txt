@@ -1,0 +1,2 @@
+Place the original APK here as input/ipogo-28.8.apk.
+The APK is not included in this ZIP because it is a large third-party application.
